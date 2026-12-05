@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>HTML5 Constraint-Validated Student Form</title>
+</head>
+<body>
+    <h1>Student Verification &amp; Onboarding (HTML5 Validation)</h1>
+    <form onsubmit="alert('Form validation successful for Tanmay Sharma (2610990067)!'); return false;">
+        <fieldset>
+            <legend><strong>Validated Student Details</strong></legend>
+            <label for="tname">Candidate Name (Alphabets only, 3&ndash;40 chars):</label><br>
+            <input type="text" id="tname" pattern="[A-Za-z ]{3,40}" required placeholder="Tanmay Sharma"><br><br>
+            <label for="troll">Roll Number (Exact 10 Digits):</label><br>
+            <input type="text" id="troll" pattern="[0-9]{10}" required placeholder="2610990067"><br><br>
+            <label for="temail">Chitkara Email Address:</label><br>
+            <input type="email" id="temail" required placeholder="tanmayO067.becse26@chitkara.edu.in"><br><br>
+            <label for="tpwd">Account Password (8&ndash;20 characters):</label><br>
+            <input type="password" id="tpwd" minlength="8" maxlength="20" required placeholder="Enter 8+ chars"><br><br>
+            <label for="tphone">Contact Number (10-digit Indian mobile):</label><br>
+            <input type="tel" id="tphone" pattern="[6-9][0-9]{9}" required placeholder="9815012345"><br><br>
+            <label for="tdob">Date of Birth (2004&ndash;2009):</label><br>
+            <input type="date" id="tdob" min="2004-01-01" max="2009-12-31" required><br><br>
+            <label for="tpct">Class XII Aggregate Percentage (50 &ndash; 100):</label><br>
+            <input type="number" id="tpct" min="50" max="100" step="0.01" required placeholder="91.20"><br><br>
+            <label for="tgit">GitHub Account URL (Optional):</label><br>
+            <input type="url" id="tgit" placeholder="https://github.com/tanmaysharma067"><br><br>
+            <input type="checkbox" id="tconfirm" required>
+            <label for="tconfirm">I declare that the academic information provided above is true and verified.</label><br><br>
+            <button type="submit">Verify &amp; Submit</button>
+            <button type="reset">Reset</button>
+        </fieldset>
+    </form>
+</body>
+</html>

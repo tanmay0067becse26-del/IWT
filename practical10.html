@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>WCAG 2.1 AA Accessible Student Portal - Tanmay Sharma</title>
+    <style>
+        body { font-family: Arial, Helvetica, sans-serif; margin: 0; color: #111827; background: #ffffff; }
+        .skip-nav { position: absolute; left: -9999px; background: #1e40af; color: #ffffff; padding: 10px 18px; font-weight: bold; }
+        .skip-nav:focus { position: static; display: inline-block; margin: 8px; }
+        a:focus, button:focus, input:focus, textarea:focus { outline: 3px solid #1d4ed8; outline-offset: 2px; }
+        header, nav, main { max-width: 840px; margin: auto; padding: 16px; }
+        .box { border: 1px solid #9ca3af; border-radius: 8px; padding: 18px; margin-bottom: 18px; }
+        .btn-action { background-color: #1e40af; color: #ffffff; border: none; padding: 10px 22px; font-weight: bold; border-radius: 5px; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <a href="#primary-content" class="skip-nav">Skip to Primary Content</a>
+    <header role="banner">
+        <h1>Chitkara University Accessible Student Portal</h1>
+        <img src="https://images.unsplash.com/photo-1562774053-701939374585?w=500" alt="Chitkara University academic building with green campus courtyard" width="360">
+    </header>
+    <hr>
+    <nav aria-label="Accessible Portal Navigation">
+        <a href="#stu-id">Student Details</a> &nbsp;&nbsp;
+        <a href="#stu-courses">Registered Subjects</a> &nbsp;&nbsp;
+        <a href="#stu-support">Support Request Form</a>
+    </nav>
+    <main id="primary-content">
+        <section id="stu-id" class="box" aria-labelledby="heading-id">
+            <h2 id="heading-id">Student Details</h2>
+            <p><strong>Name:</strong> Tanmay Sharma | <strong>Roll No:</strong> 2610990067 | <strong>Group:</strong> CSE (G8)</p>
+        </section>
+        <section id="stu-courses" class="box" aria-labelledby="heading-courses">
+            <h2 id="heading-courses">Semester 1 Registered Subjects</h2>
+            <ul>
+                <li>26CSE0106 &mdash; Introduction to Web Technologies</li>
+                <li>26CSE0101 &mdash; Structured Programming in C</li>
+                <li>26MAT0101 &mdash; Engineering Mathematics</li>
+            </ul>
+        </section>
+        <section id="stu-support" class="box" aria-labelledby="heading-form">
+            <h2 id="heading-form">Student Accessibility &amp; Academic Helpdesk</h2>
+            <p>Fields marked with an asterisk (*) are required.</p>
+            <form onsubmit="document.getElementById('live-feedback').textContent='Your accessible query has been submitted!'; return false;">
+                <label for="in-name">Student Full Name *</label><br>
+                <input type="text" id="in-name" required value="Tanmay Sharma"><br><br>
+                <label for="in-email">Institutional Email ID *</label><br>
+                <input type="email" id="in-email" required value="tanmayO067.becse26@chitkara.edu.in"><br><br>
+                <label for="in-msg">Query Description *</label><br>
+                <textarea id="in-msg" rows="3" cols="42" required placeholder="Type your academic or accessibility query here..."></textarea><br><br>
+                <button type="submit" class="btn-action">Submit Query</button>
+            </form>
+            <p id="live-feedback" role="status" aria-live="polite">WCAG 2.1 AA landmarks, labels, and keyboard focus outlines enabled.</p>
+        </section>
+    </main>
+</body>
+</html>
