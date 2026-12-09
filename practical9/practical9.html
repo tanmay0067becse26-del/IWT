@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Chitkara Student Academic Dashboard | UI/UX Design</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; background-color: #eef2f6; color: #1e293b; }
+        header { background-color: #b91c1c; color: #ffffff; padding: 22px 34px; }
+        nav { background-color: #1e293b; padding: 12px 34px; }
+        nav a { color: #f8fafc; text-decoration: none; margin-right: 24px; font-weight: 600; font-size: 14px; }
+        .status-strip { background-color: #ecfdf5; border-left: 5px solid #059669; color: #065f46; padding: 12px 18px; max-width: 840px; margin: 20px auto; border-radius: 5px; }
+        .panel-card { background-color: #ffffff; max-width: 840px; margin: 18px auto; padding: 24px; border-radius: 10px; box-shadow: 0 3px 10px rgba(0,0,0,0.06); }
+        table { width: 100%; border-collapse: collapse; margin-top: 12px; }
+        th, td { border: 1px solid #cbd5e1; padding: 10px 12px; text-align: left; }
+        th { background-color: #f1f5f9; }
+        .btn-red { background-color: #b91c1c; color: #ffffff; border: none; padding: 10px 18px; border-radius: 6px; font-weight: 600; cursor: pointer; }
+        .btn-gray { background-color: #e2e8f0; color: #0f172a; border: none; padding: 10px 18px; border-radius: 6px; font-weight: 600; cursor: pointer; margin-left: 8px; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Chitkara University Student Portal</h1>
+        <p>Welcome, Tanmay Sharma | Roll No: 2610990067 | Group: CSE (G8)</p>
+    </header>
+    <nav>
+        <a href="#summary">Student Profile</a>
+        <a href="#records">Attendance Record</a>
+        <a href="#support">Helpdesk</a>
+    </nav>
+    <div class="status-strip"><strong>Verification Notice:</strong> Semester 1 registration and IWT (26CSE0106) practical records are approved.</div>
+    <section id="summary" class="panel-card">
+        <h2>Academic Profile Overview</h2>
+        <p><strong>Degree:</strong> B.E. Computer Science &amp; Engineering | <strong>Email:</strong> tanmayO067.becse26@chitkara.edu.in</p>
+        <button class="btn-red" onclick="alert('Hall Ticket downloaded for Tanmay Sharma!')">Download Hall Ticket</button>
+        <button class="btn-gray" onclick="alert('End-Term Practical Exams begin December 2026')">Check Exam Schedule</button>
+    </section>
+    <section id="records" class="panel-card">
+        <h2>Course-Wise Attendance Summary</h2>
+        <table>
+            <thead><tr><th>Subject Code</th><th>Course Name</th><th>Attendance %</th><th>Status</th></tr></thead>
+            <tbody>
+                <tr><td>26CSE0106</td><td>Introduction to Web Technologies</td><td>95%</td><td>Eligible</td></tr>
+                <tr><td>26CSE0101</td><td>Structured Programming in C</td><td>92%</td><td>Eligible</td></tr>
+                <tr><td>26MAT0101</td><td>Engineering Mathematics</td><td>90%</td><td>Eligible</td></tr>
+            </tbody>
+        </table>
+    </section>
+</body>
+</html>

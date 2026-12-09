@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS3 Pseudo-Classes &amp; Pseudo-Elements Demo</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #e2e8f0; padding: 32px 16px; color: #1e293b; }
+        .container-box { max-width: 740px; margin: auto; background-color: #ffffff; padding: 28px; border-radius: 12px; box-shadow: 0 4px 14px rgba(0,0,0,0.07); }
+        h1::before { content: "★ "; color: #d97706; }
+        h1::after { content: " ACTIVE"; font-size: 12px; background-color: #b91c1c; color: #ffffff; padding: 3px 8px; border-radius: 4px; margin-left: 8px; vertical-align: middle; }
+        blockquote { background-color: #f8fafc; padding: 14px 20px; border-left: 4px solid #1d4ed8; font-style: italic; margin: 18px 0; }
+        blockquote::before { content: "“"; font-size: 26px; color: #1d4ed8; font-weight: bold; }
+        blockquote::after { content: "”"; font-size: 26px; color: #1d4ed8; font-weight: bold; }
+        .doc-link::after { content: " ↗ (External Link)"; font-size: 12px; color: #1d4ed8; font-weight: 600; }
+        ul { padding-left: 0; list-style: none; }
+        ul li { padding: 10px 14px; border-radius: 6px; }
+        ul li:nth-child(odd) { background-color: #f1f5f9; }
+        ul li:hover { background-color: #dbeafe; color: #1e3a8a; font-weight: 600; }
+        input { padding: 9px 12px; border: 1px solid #94a3b8; border-radius: 5px; width: 290px; margin-top: 8px; }
+        input:focus { background-color: #fef3c7; border: 2px solid #d97706; outline: none; }
+    </style>
+</head>
+<body>
+    <div class="container-box">
+        <h1>Developer BootCamp Portal</h1>
+        <blockquote>Pseudo-elements allow developers to inject decorative symbols, badges, and quotes cleanly via CSS.</blockquote>
+        <ul>
+            <li>Module 1: Semantic HTML5 &amp; Document Structure</li>
+            <li>Module 2: Interactive &amp; Structural Pseudo-Classes</li>
+            <li>Module 3: Virtual Content Generation with ::before &amp; ::after</li>
+        </ul>
+        <p><a class="doc-link" href="https://developer.mozilla.org" target="_blank">MDN Web Documentation</a></p>
+        <input type="text" placeholder="Focus here to trigger :focus styling">
+        <p style="margin-top:20px; font-size:13px; color:#475569;">Student: Tanmay Sharma (2610990067) | Group: CSE (G8)</p>
+    </div>
+</body>
+</html>
